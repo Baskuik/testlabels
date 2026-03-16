@@ -50,5 +50,5 @@ class ListWikiLabels extends Component implements HasForms, HasTable, HasActions
     public function render()
     {
         return view('livewire.list-wiki-labels');
-    }
+    } 
 }
